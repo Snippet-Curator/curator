@@ -10,7 +10,7 @@ function normalizeWeight(val, min, max) {
 function recencyScore(lastOpened, maxDay) {
   const openedDate = new Date(lastOpened)
   if (isNaN(openedDate.getTime())) {
-    return 0.1 + Math.random() * 0.9
+    return 0.8 + Math.random() * 0.2
   }
   const daysAgo = (Date.now() - openedDate.getTime()) / (1000 * 60 * 60 * 24)
 
