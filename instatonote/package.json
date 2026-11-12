@@ -1,6 +1,6 @@
 {
   "name": "instatonote",
-  "version": "0.0.3",
+  "version": "0.0.4",
   "description": "",
   "license": "ISC",
   "author": "",
@@ -9,6 +9,6 @@
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
     "dev": "python -m uvicorn main:app --host 0.0.0.0 --port 8000",
-    "docker": "docker build -t kangruixiang/instatonote:0.0.3 . && docker tag kangruixiang/instatonote:0.0.3 kangruixiang/instatonote:latest && docker push kangruixiang/instatonote:0.0.3 && docker push kangruixiang/instatonote:latest"
+    "docker": "docker build -t kangruixiang/instatonote:0.0.4 . && docker tag kangruixiang/instatonote:0.0.4 kangruixiang/instatonote:latest && docker push kangruixiang/instatonote:0.0.4 && docker push kangruixiang/instatonote:latest"
   }
 }
