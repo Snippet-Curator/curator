@@ -189,7 +189,7 @@
 		await tick();
 		const promise = changeNotesNotebook({ selectedNotesID, newNotebookID });
 		toast.promise(promise, {
-			loading: `Changine notebook...`,
+			loading: `Changing notebook...`,
 			success: `Changed notebook.`,
 			error: 'Failed to change notebook.'
 		});
