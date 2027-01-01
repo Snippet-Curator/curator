@@ -1,4 +1,4 @@
-import os, re, glob, base64, mimetypes, tempfile
+import re, glob, base64, mimetypes, tempfile
 from jinja2 import Environment, FileSystemLoader
 import instaloader
 
